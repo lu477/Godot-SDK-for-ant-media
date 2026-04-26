@@ -1,0 +1,44 @@
+[gd_scene load_steps=3 format=3 uid="uid://cilqjb6gjn0x7"]
+
+[ext_resource type="Script" uid="uid://ch02wohllvd46" path="res://scripts/AntMediaSignaller.gd" id="1_4lyoc"]
+[ext_resource type="Script" uid="uid://bf05v2j6ni8dk" path="res://scripts/publishbutton.gd" id="2_i052m"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_4lyoc")
+log_label_path = NodePath("CanvasLayer/RichTextLabel")
+camera_display_path = NodePath("CanvasLayer/TextureRect")
+source_dropdown_path = NodePath("CanvasLayer/OptionButton")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer"]
+offset_top = 285.0
+offset_right = 1153.0
+offset_bottom = 647.0
+bbcode_enabled = true
+
+[node name="Start" type="Button" parent="CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 547.0
+offset_top = 98.0
+offset_right = -498.0
+offset_bottom = -519.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Start Publish"
+script = ExtResource("2_i052m")
+target_script_path = NodePath("../..")
+
+[node name="OptionButton" type="OptionButton" parent="CanvasLayer"]
+offset_left = 504.0
+offset_top = 59.0
+offset_right = 687.0
+offset_bottom = 86.0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer"]
+offset_left = 369.0
+offset_top = 136.0
+offset_right = 830.0
+offset_bottom = 353.0
